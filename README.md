@@ -4,6 +4,8 @@
 Lumio is an **AI-powered, autonomous moderation and community management agent** that lives forever on **AO (Arweave’s decentralized supercomputer)**.  
 It helps communities on **Discord, Telegram, and Web3 platforms** stay safe, engaged, and self-sustaining.
 
+[Demo Video](https://www.youtube.com/watch?v=5EAo0K2vPUc)
+
 ---
 
 ### 🔹 Core Features
